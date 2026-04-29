@@ -37,7 +37,7 @@ function PhysicalDesign() {
       {/* Master plate: the city as imagined */}
       <figure className="pd-plate">
         <div className="pd-plate-frame">
-          <img src="assets/master-plate.png" alt="Master rendering of Benito — annotated transit map, plaza, hillside terraces, material palette, and vernacular dwellings" />
+          <img src="assets/master-plate.jpg" alt="Master rendering of Benito — annotated transit map, plaza, hillside terraces, material palette, and vernacular dwellings" />
         </div>
         <figcaption className="pd-plate-cap">
           <div className="pd-plate-num">PLATE I</div>
